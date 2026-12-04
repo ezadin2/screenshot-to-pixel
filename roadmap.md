@@ -1,7 +1,8 @@
 # FAYDARENT integration
 - [x] Inspect both source archives and public live reference; map selective reuse.
 - [x] Prepare integration plan and identify preservation risks.
-- [ ] Resolve final destination — current project is blank, not starter-app-clone; awaiting user's choice.
+- [x] Resolve final destination — user chose downloadable changes to apply to starter-app-clone.
+- [ ] Package inspected changed source files with an application guide for the primary repository.
 - [ ] Integrate design system and shared workspace presentation in the resolved primary destination.
 - [ ] Integrate owner and renter presentation while retaining real workflows.
 - [ ] Refine public marketplace across all rental categories.
